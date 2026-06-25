@@ -1,0 +1,72 @@
+
+list = [
+    ["Q1) What is the capital of India?", 
+     "a) Mumbai", 
+     "b) New Delhi", 
+     "c) Kolkata", 
+     "d) Chennai", 
+     "b"],
+
+    ["Q2) Which language is primarily used for Python development?", 
+     "a) C", 
+     "b) Java", 
+     "c) Python", 
+     "d) JavaScript", 
+     "c"],
+
+    ["Q3) Which keyword is used to define a function in Python?", 
+     "a) function", 
+     "b) define", 
+     "c) func", 
+     "d) def", 
+     "d"],
+
+    ["Q4) Which data type stores key-value pairs in Python?", 
+     "a) List", 
+     "b) Tuple", 
+     "c) Dictionary", 
+     "d) Set", 
+     "c"],
+
+    ["Q5) What is the output of len('Python')?", 
+     "a) 5", 
+     "b) 6", 
+     "c) 7", 
+     "d) Error", 
+     "b"],
+
+    ["Q6) Which loop is used when the number of iterations is known?", 
+     "a) while", 
+     "b) do-while", 
+     "c) for", 
+     "d) if", 
+     "c"],
+
+    ["Q7) Which operator is used for equality comparison in Python?", 
+     "a) =", 
+     "b) ==", 
+     "c) !=", 
+     "d) >=", 
+     "b"],
+
+    ["Q8) Which function is used to take input from the user?", 
+     "a) print()", 
+     "b) scan()", 
+     "c) input()", 
+     "d) read()", 
+     "c"],
+
+    ["Q9) Which symbol is used to start a comment in Python?", 
+     "a) //", 
+     "b) /*", 
+     "c) #", 
+     "d) --", 
+     "c"],
+
+    ["Q10) Which function is used to find the length of a list?", 
+     "a) length()", 
+     "b) size()", 
+     "c) len()", 
+     "d) count()", 
+     "c"]
+]
